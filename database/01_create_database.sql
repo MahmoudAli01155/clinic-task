@@ -1,0 +1,3 @@
+IF DB_ID(N'ClinicDb') IS NULL
+    CREATE DATABASE ClinicDb;
+GO
