@@ -1,0 +1,67 @@
+.patients-page {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 24px 16px 48px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.patients-page__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+}
+
+.patients-page__header p {
+  margin: 4px 0 0;
+  color: var(--color-muted);
+}
+
+.patients-page h2 {
+  font-size: 18px;
+  margin-bottom: 16px;
+}
+
+.patient-form {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+}
+
+.patient-form__wide {
+  grid-column: 1 / -1;
+}
+
+.patients-table__wrapper {
+  overflow-x: auto;
+}
+
+.patients-table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 14px;
+}
+
+.patients-table th,
+.patients-table td {
+  padding: 10px 8px;
+  text-align: left;
+  border-bottom: 1px solid var(--color-border);
+  white-space: nowrap;
+}
+
+.patients-table td[dir='rtl'] {
+  text-align: right;
+}
+
+.patients-table__empty {
+  color: var(--color-muted);
+}
+
+@media (max-width: 640px) {
+  .patient-form {
+    grid-template-columns: 1fr;
+  }
+}
